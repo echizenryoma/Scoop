@@ -22,15 +22,19 @@
     },
     "pre_install": "if (!(is_admin)) { error \"$app requires admin rights to $cmd\"; break }",
     "post_install": [
-        "New-Item -ItemType Directory -Path \"$Env:ProgramFiles\\OpenSSH\" -Force | Out-Null",
-        "Copy-Item -Path \"$dir\\*\" -Destination \"$Env:ProgramFiles\\OpenSSH\" -Recurse -Force",
-        "& \"$Env:ProgramFiles\\OpenSSH\\install-sshd.ps1\""
+        "$sshDir = \"$Env:ProgramFiles\\OpenSSH\"",
+        "New-Item -ItemType Directory -Path \"$sshDir\" -Force | Out-Null",
+        "Copy-Item -Path \"$dir\\*\" -Destination \"$sshDir\" -Recurse -Force",
+        "& \"$sshDir\\install-sshd.ps1\"",
+        "Add-Path \"$sshDir\" -Global"
     ],
-    "pre_uninstall": [
-        "if (!(is_admin)) { error \"$app requires admin rights to $cmd\"; break }",
-        "& \"$Env:ProgramFiles\\OpenSSH\\uninstall-sshd.ps1\""
+    "pre_uninstall": "if (!(is_admin)) { error \"$app requires admin rights to $cmd\"; break }",
+    "post_uninstall": [
+        "$sshDir = \"$Env:ProgramFiles\\OpenSSH\"",
+        "& \"$sshDir\\uninstall-sshd.ps1\"",
+        "Remove-Item -Path \"$sshDir\" -Recurse -Force",
+        "Remove-Path \"$sshDir\" -Global"
     ],
-    "post_uninstall": "Remove-Item -Path \"$Env:ProgramFiles\\OpenSSH\" -Recurse -Force",
     "checkver": {
         "github": "https://github.com/PowerShell/Win32-OpenSSH",
         "regex": "(?:v)?([\\d.]+p\\d)-Preview"
