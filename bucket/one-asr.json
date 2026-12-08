@@ -5,7 +5,6 @@
     "license": "MIT",
     "url": "https://github.com/eclipse005/OneAsr/releases/download/v2.0.0/OneAsr_2.0.0_windows_portable.zip",
     "hash": "38b820a6063253c2e19a9a3c08d02b1c449832ab41ba74c6458d8e24196907bb",
-    "bin": "oneasr-cli.exe",
     "shortcuts": [
         [
             "oneasr.exe",
