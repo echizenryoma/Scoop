@@ -1,10 +1,10 @@
 {
-    "version": "3.15.0",
+    "version": "3.16.0",
     "description": "Free, open-source system cleaner and security scanner",
     "homepage": "https://usekudu.com",
     "license": "MIT",
-    "url": "https://github.com/AdventDevInc/kudu/releases/download/v3.15.0/Kudu-Portable-3.15.0-x64.zip",
-    "hash": "4c5eb116a8e11e5e75f449a47ef27313145a77a731bde248f5d5e32cfae734cb",
+    "url": "https://github.com/AdventDevInc/kudu/releases/download/v3.16.0/Kudu-Portable-3.16.0-x64.zip",
+    "hash": "f9368d77e26f3786f2d2e9ae5aa628111a2b7b5322cca437536a452a8c63a656",
     "shortcuts": [
         [
             "Kudu.exe",
