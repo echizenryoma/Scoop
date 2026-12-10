@@ -1,5 +1,5 @@
 {
-    "version": "20.0.14.0",
+    "version": "26.0.6.0",
     "description": "Kaspersky Virus Removal Tool",
     "homepage": "https://www.kaspersky.com/downloads/free-virus-removal-tool",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://www.kaspersky.com/end-user-license-agreement"
     },
     "url": "https://devbuilds.s.kaspersky-labs.com/devbuilds/KVRT/latest/full/KVRT.exe",
-    "hash": "cf06b5c614c36c8a2bcf0cae0371d9d1fcc3362978e970e7e3669a18363d8094",
+    "hash": "f166d380c221e359dad896d2f4348915d74131a8362536cad878b2cf4b8e2422",
     "bin": "KVRT.exe",
     "shortcuts": [
         [
