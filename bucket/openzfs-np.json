@@ -1,12 +1,12 @@
 {
-    "version": "2.4.4",
+    "version": "2.4.4p1",
     "description": "The open source port of OpenZFS on Windows",
     "homepage": "https://github.com/openzfsonwindows/openzfs",
     "license": "Public Domain",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openzfsonwindows/openzfs/releases/download/zfswin-2.4.4/OpenZFSOnWindows-2.4.4.exe#/setup.exe",
-            "hash": "b25ee3584b468f2c9f81cef3a13e41e4817361bf9c3ebbf608648563f6bd719b"
+            "url": "https://github.com/openzfsonwindows/openzfs/releases/download/zfswin-2.4.4p1/OpenZFSOnWindows-2.4.4p1.exe#/setup.exe",
+            "hash": "239d656ef1d2adc1c6d848b943011294acbbd55943183df34043bc1a00cc5178"
         }
     },
     "installer": {
