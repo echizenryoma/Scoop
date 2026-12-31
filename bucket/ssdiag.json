@@ -1,0 +1,31 @@
+{
+    "version": "0.8.24",
+    "description": "ssdiag read-only probe, normal Windows boot",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases/download/v2.2.1/ssdiag-x86_64-windows-0.8.24.exe#/ssdiag.exe",
+            "hash": "38efa4da231ebbd38c39fd0c4a79857f1b1a3b18f0484a58ec39ddb69ccd32de"
+        }
+    },
+    "bin": "ssdiag.exe",
+    "checkver": {
+        "script": [
+            "$resp = Invoke-WebRequest -Uri 'https://api.github.com/repos/physicsdolphin/nv-uefi-unlocker/releases/latest'",
+            "$json = $resp.Content | ConvertFrom-Json",
+            "$tag = $json.tag_name",
+            "$asset = $json.assets | Where-Object name -Match '^ssdiag-x86_64-windows-(\\d+(?:\\.\\d+)+)\\.exe$' | Sort-Object { [version]($_.name -replace '^ssdiag-x86_64-windows-|\\.exe$', '') } | Select-Object -Last 1",
+            "$version = $asset.name -replace '^ssdiag-x86_64-windows-|\\.exe$', ''",
+            "Write-Output \"$version $tag\""
+        ],
+        "regex": "(?<version>.+)\\s(?<tag>.+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases/download/$matchTag/ssdiag-x86_64-windows-$version.exe#/ssdiag.exe"
+            }
+        }
+    }
+}
