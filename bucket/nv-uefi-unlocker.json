@@ -1,0 +1,24 @@
+{
+    "version": "2.2.1",
+    "description": "Revert Gimpvidia's limit",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases/download/v2.2.1/nv-uefi-unlocker-v2.2.1.zip",
+            "hash": "581fb4106a884c38f5a3b5049dab4aef88f32c3c396c35744068806eac19584e"
+        }
+    },
+    "persist": [
+        "inputs",
+        "usbroot"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/physicsdolphin/nv-uefi-unlocker/releases/download/v$version/nv-uefi-unlocker-v$version.zip"
+            }
+        }
+    }
+}
