@@ -1,10 +1,10 @@
 {
-    "version": "2.4.0",
+    "version": "2.5.0",
     "description": "Local · Offline · Batch audio/video → SRT / ASS / TXT subtitles",
     "homepage": "https://github.com/eclipse005/OneAsr",
     "license": "MIT",
-    "url": "https://github.com/eclipse005/OneAsr/releases/download/v2.4.0/OneAsr_2.4.0_windows_portable.zip",
-    "hash": "11d2cf286bfd49528048b1cec4ee5dd1e135b9d2c4d7e854be25d888d520addf",
+    "url": "https://github.com/eclipse005/OneAsr/releases/download/v2.5.0/OneAsr_2.5.0_windows_portable.zip",
+    "hash": "1fb22975b419686f97380033637e081b94d340b2782589dd4bee000c0298db1a",
     "shortcuts": [
         [
             "oneasr.exe",
